@@ -8,16 +8,27 @@ Shiva-IP is a simply python Tool, which can be used to Ip lookup and to get info
 
 # Installation and usage guide
 `$ apt-get update -y`
+
 `$ apt-get upgrade -y`
+
 `$ pkg install python -y` 
+
 `$ pkg install python2 -y`
+
 `$ pkg install git -y`
+
 `$ pip install requests`
+
 `$ ls`
+
 `$ git clone https://github.com/shivagyaworld/Shiva-IP`
+
 `$ ls`
+
 `$ cd Shiva-IP`
+
 `$ ls`
+
 `$ python Shiva-IP.py -v (your victim ip here)`
 
 Well, You got the victim IP.
