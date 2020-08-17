@@ -1,0 +1,33 @@
+# Welcome to the Shiva-IP wiki!
+
+Shiva-IP is a simply python Tool, which can be used to Ip lookup and to get information of perticualr target Ip. This tool works on both rooted device and Non-rooted device.
+
+# Shiva-IP is available for
+
+* TERMUX
+
+# Installation and usage guide
+`$ apt-get update -y`
+`$ apt-get upgrade -y`
+`$ pkg install python -y` 
+`$ pkg install python2 -y`
+`$ pkg install git -y`
+`$ pip install requests`
+`$ ls`
+`$ git clone https://github.com/shivagyaworld/Shiva-IP`
+`$ ls`
+`$ cd Shiva-IP`
+`$ ls`
+`$ python Shiva-IP.py -v (your victim ip here)`
+
+Well, You got the victim IP.
+
+# Subscribe To our Youtube Channel
+[Youtube](https://www.youtube.com/channel/UCiSYeCHlYCeEQ5UYy30Hs9w))
+
+# Chekout our website
+[Website](https://ShivagyaWorld.blogspot.com)
+
+# Warning
+
+**This tool is only for educational purpose, if you use this tool for illegal purposes except education, we will not be responsible in such cases.**
